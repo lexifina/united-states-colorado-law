@@ -1,0 +1,7 @@
+# Sec. 14-21. Commencement of actions.
+
+(a) *City to file complaint, or issue summons or complaint or both.* An action for the violation of a municipal ordinance shall be brought in the name of the "City and County of Denver" as plaintiff against the person who is alleged to have violated the ordinance as defendant and shall be commenced by filing a complaint with the chief clerk of the county court, or by the issuance of a summons or a complaint or both a summons and a complaint by an officer or employee of the city acting in an official capacity.
+
+(b) *Limitation of actions.* Except as otherwise specifically provided in this Code, no action for the violation of a municipal ordinance shall be commenced after the expiration of one (1) year from the date of such violation; provided, however, that if, at the date of such violation, any person subject to being fined or imprisoned or fined and imprisoned for or on account of such violation is out of the city or has absconded or concealed himself/herself, the period so limited for the commencement of the action for such violation shall not begin to run until the person comes into the city or while the person is so absconded or concealed; and if, after the date of such violation, the person departs from the city or absconds or conceals himself/herself, the time of the absence or concealment shall not be computed as a part of the period within which the action must be commenced.
+
+(Code 1950, § 152.1; Ord. No. 125-91, § 2, 2-19-91)
