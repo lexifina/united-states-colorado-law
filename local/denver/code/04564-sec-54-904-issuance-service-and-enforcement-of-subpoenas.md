@@ -1,0 +1,9 @@
+# Sec. 54-904. Issuance, service, and enforcement of subpoenas.
+
+(a) The vehicle impoundment hearing officer shall issue subpoenas and subpoenas duces tecum to compel the attendance of witnesses with or without tangible items to vehicle impoundment hearings. Subpoenas shall be issued under the seal of the county court and the signature of any clerk or judge of the county court. The vehicle impoundment hearing officer shall issue subpoenas when a hearing has been set and subpoenas have been requested by the city or the claimant to any vehicle that is the subject of a hearing. Such request must be made in compliance with the provisions of this division and any rules or procedures promulgated hereunder.
+
+(b) The vehicle impoundment hearing officer shall mail or deliver the issued subpoenas to the party requesting them. The party requesting the subpoenas shall be solely responsible for serving the subpoena on the witness along with witness fees and mileage at least forty-eight (48) hours before the hearing in accordance with the Colorado Rules of Civil Procedure and the Colorado Revised Statutes.
+
+(c) It shall be the duty of all persons served with a subpoena under the provisions of this section to appear and testify at the hearing and to bring with them the books, papers and tangible things specified in the subpoena. Failure to appear or failure to produce the books, papers, and tangible things specified in the subpoena shall constitute a contempt of the county court.
+
+(d) If a witness properly served with a subpoena under the provisions of this section fails to appear or fails to bring with him or her the books, papers, and tangible things specified in the subpoena, the party requesting the subpoena may request one continuance of the hearing, which may or may not be granted in the sole discretion of the vehicle impoundment hearing officer. (Ord. No. 569-97, § 1, 8-25-97)
