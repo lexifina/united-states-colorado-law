@@ -1,0 +1,5 @@
+# Sec. 5-13. Permit or contract necessary to use airport facilities.
+
+(a) It shall be unlawful for any person to use Denver Municipal Airport System as a base or terminal for commercial aviation activities; or for any person to conduct any business or concession upon Denver Municipal Airport System or upon any land acquired by the city for use in connection with the airport or roadways or other facilities used or operated in connection with the airport system; or for any person to sell, offer for sale or furnish any commodity, article, facility or service upon the Denver Municipal Airport System, without first obtaining a written permit from the manager of aviation issued pursuant to the rules and regulations for the operation, management and control of the airport, or alternatively receiving a written contract from the manager of aviation.
+
+(b) The term "concession" or "business" as used in this section shall mean the sale, offering for sale, or the furnishing of any commodity, article, facility or service. (Code 1950, §§ 371.2, 371.3; Ord. No. 359-86, 6-16-86; Ord. No. 490-94 § 1, 6-27-94)
