@@ -1,0 +1,5 @@
+# § 9.7.4 Recognition of bargaining agent.
+
+The employee organization selected by a majority of the Firefighters voting in an election in the City and County of Denver shall be recognized by the City and County of Denver as the sole and exclusive agent for all Firefighters unless and until representation by such employee organization is withdrawn by a vote of a majority of the Firefighters voting in an election. The employee organization representing the Firefighters on January 1, 1979, shall be recognized by the City and County of Denver as the sole and exclusive agent for all Firefighters unless and until representation is withdrawn as provided herein. An election held for the purpose of selecting or removing the sole and exclusive agent for the Firefighters shall be conducted under the supervision of the American Arbitration Association (or its successor) and the cost of such election shall not be borne by the City and County of Denver.
+
+(Charter 1960, C5.80-3; amended June 15, 1971; amended May 15, 1979; Ord. No. 428-02, § 1, 6-3-02, elec. 8-13-02)
