@@ -1,0 +1,8 @@
+# Sec. 12-91. Legislative intent.
+
+It is the intent of the council to increase access to the various agencies and departments of the city for neighborhood organizations; to improve the flow of information between these groups and agencies of the city; and to enable such organizations to present their positions before certain decisions affecting their neighborhoods are made by agencies and departments of the city. For these reasons, the council hereby intends to extend official recognition to neighborhood organizations and/or coalitions of neighborhood organizations registered with the city; to notify such organizations in advance of occasions when decisions are to be reached on certain matters affecting their neighborhoods; and to afford representatives of such organizations the opportunity to present the positions of the organizations at such times. The council encourages neighborhood organizations to work
+COMMUNITY PLANNING AND DEVELOPMENT—REGISTERED NEIGHBORHOOD ORGANIZATIONS § 12-94
+
+cooperatively with any adjacent or overlapping neighborhood organizations to determine positions on issues affecting the neighborhood and to conduct business in an organized, representative and fair manner, which is designed to obtain informed participation from as many neighborhood citizens as possible. Neighborhoods are also encouraged to cultivate neighborhood membership and participation that reflects the ethnic and socio-economic composition of the neighborhood they represent. Registration of organizations with overlapping boundaries is allowed but the formation of numerous overlapping neighborhood organizations is strongly discouraged.
+
+(Ord. No. 634-00, § 3, 8-14-00; Ord. No. 53-05, § 1, 1-31-05)
