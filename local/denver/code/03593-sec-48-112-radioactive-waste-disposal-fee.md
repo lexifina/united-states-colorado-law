@@ -1,0 +1,7 @@
+# Sec. 48-112. Radioactive waste disposal fee.
+
+Any person who disposes of or implements a remedial action to control radioactive waste or radium contaminated material shall be charged a fee of five dollars and ten cents ($5.10) per cubic foot of radioactive waste or radium contaminated material that remains on property within the City and County of Denver with no intention of and provision for subsequent removal.
+
+a. Permanent disposal and control of radioactive waste and radium contaminated material are not permitted uses of property pursuant to chapter 59 of the Revised Municipal Code and nothing contained herein shall be deemed to authorize disposal or control of radioactive waste or radium contaminated material. This fee shall apply if, notwithstanding the prohibition, a person disposes or controls radioactive waste or radium contaminated material on property within the city.
+
+b. The fee imposed by this section shall not apply to persons who dispose of or control radioactive waste or radium contaminated material incidental to installation, maintenance, repair, improvement or replacement of utilities, streets, sidewalks and alleys in public rights-of-way regulated pursuant to chapter 49 of the Revised Municipal Code and pursuant to the manager’s regulations titled "Management Plan Denver Radium Site, Operable Unit 7 Denver Streets." (Ord. No. 549-96, § 1, 7-1-96; Ord. No. 145-97, § 1, 3-3-97; Ord. No. 590-04, § 2, 8-23-04)
