@@ -1,0 +1,3 @@
+# Sec. 14-33.5. Admissibility of laboratory test results.
+
+(a) Any report or copy thereof or the findings of the criminalistics laboratory shall be received in evidence in any court proceeding in the same manner and with the same force and effect as if the employee or technician of the criminalistics laboratory who accomplished the requested analysis, comparison, or identification had testified in person. Any party may request that such employee or technician testify in person at a criminal trial on behalf of the city before a jury or to the court, by notifying the witness and other party at least ten (10) days before the date of such criminal trial. (Ord. No. 904-96, § 2, 10-15-96; Ord. No. 1029-96, § 1, 11-25-96)
