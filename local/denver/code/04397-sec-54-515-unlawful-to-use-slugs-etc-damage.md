@@ -1,0 +1,4 @@
+# Sec. 54-515. Unlawful to use slugs, etc., damage.
+
+It shall be unlawful for any person to deposit in any coin-operated parking meter anything other than a lawful coin of the United States, or to deposit therein any lawful coin that is bent, cut, torn, battered or otherwise misshapen, or to otherwise use any card or other device in a parking meter having alternative payment capability in lieu of a card or device lawful and appropriate to an alternative payment process at such parking meter. It shall be unlawful for any unauthorized person to remove, deface, tamper with, open, break, destroy or damage any parking meter. It shall be unlawful for any person willfully to manipulate any parking meter in such a manner that the parking meter or any indicator thereon will not operate the correct amount of unexpired time before a violation.
+(Code 1950, § 527.8; Ord. No. 771-00, § 11, 10-2-00)
