@@ -1,0 +1,7 @@
+# § 9.6.12 Police Pension and Relief Board.
+
+(A) Board created. There is hereby created a "Police Pension and Relief Board" consisting of five members, who shall serve without compensation. The Board shall consist of the Manager of Safety, a member appointed by the Manager of Safety, and three members of the Denver Police Department in the Classified Service, who shall be elected by a secret ballot of all the members of the Denver Police Department in the Classified Service. Members of the Board shall be appointed and elected between January 1 and January 15 of each year to serve for terms of one year, or until their successors have been appointed and duly qualified.
+
+(B) Powers and duties of Board. The Police Pension and Relief Board shall have exclusive control of all matters pertaining to the granting of relief to members of the Denver Police Department, in the Classified Service, who shall become sick or injured during their term of active service, and to the granting of pensions to the members of the department and their dependents at the termination of their active service with the department, in compliance with the provisions of this Section and with written criteria to be adopted by the Board. The decisions of the Board shall be final and subject to review on appeal by the District Court of the City and County of Denver.
+
+(Charter 1960, C5.37, C5.37-1; amended May 15, 1906; amended May 20, 1947; amended August 9, 1988; Ord. No. 03-138, § 1, 2-24-03, elec. 5-6-03)
