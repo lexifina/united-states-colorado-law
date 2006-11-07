@@ -1,0 +1,7 @@
+# § 2.5.4 Powers and duties of Treasurer.
+
+(A) Receipt and payment of money. The Treasurer shall receive, receipt for and keep the money of the City and County and pay out the same only in accordance with rules promulgated by the Manager of Finance as provided in Section 2.5.3 (J) and any other applicable law or regulation.
+
+(B) All revenue reported to and recorded by Treasurer. All revenues arising from taxes, licenses, fees, fines, penalties and forfeitures, and from any other source whatsoever, which may be collected or received by any officer or employee of the City and County, or any department thereof, in their official capacity or for the performance of any official duty, shall be reported to and recorded by the treasurer in accordance with procedures established by the Manager of the Department of Finance.
+
+(C) Other duties. The Treasurer shall, in addition to performing the duties herein specifically required, perform such other duties not inconsistent with the laws of the State and this Charter as the Council may by ordinance require. (Charter 1960, A5.2, A5.3, A5.4, A5.10, A5.11, A5.17; Subsection (A), Charter 1904, § 51. Subsection (B) Charter 1904 § 221. Subsection (C), Charter 1904, § 52; amended November 2, 1999. Subsection (D), Charter 1904, § 53. Subsection (E), Charter 1904, § 237. Subsection (F), Charter 1904, § 59.; Ord. No. 426-02, § 1, 6-3-02, elec. 8-13-02; Ord. No. 582-06, § 1, 8-22-06, elec. 11-7-06)
