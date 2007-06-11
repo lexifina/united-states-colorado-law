@@ -1,0 +1,4 @@
+# Sec. 54-824. Payment of penalty assessment.
+
+The fine or penalty specified in the penalty assessment notice may be paid at the office of the clerk of the county court on or before the appearance date. Acceptance of a penalty assessment notice and payment of the prescribed fine or penalty and surcharge to the clerk of the county court shall be deemed a complete satisfaction for the violation, and the defendant shall be given a receipt which so states when the fine or penalty is paid. Checks tendered by the defendant to and accepted by the clerk of the court and on which payment is received by the clerk shall be deemed sufficient receipt. If payment is made using the Internet, a receipt is available to print at conclusion of payment.
+(Ord. No. 756-89, § 23, 12-18-89; Ord. No. 283-07, § 1, 6-11-07)
