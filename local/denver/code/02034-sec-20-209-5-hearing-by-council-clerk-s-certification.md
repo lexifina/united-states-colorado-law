@@ -1,0 +1,5 @@
+# Sec. 20-209.5. Hearing by council; clerk’s certification.
+
+After the period specified in such notice, council sitting as a board of equalization, at its next regular meeting, or on adjournment thereof, shall hear and determine all written complaints and objections filed with the manager and may confirm the assessments proposed or make any modifications which may seem equitable and just. After the consideration of all objections to the assessments council shall certify any such modifications to the manager who shall prepare an assessing ordinance in accordance therewith and transmit the same to council. The assessing ordinance shall assess the annual costs of the continuing care, operation, security, repair, maintenance and replacement of the local public improvements against the real properties, exclusive of improvements thereon, as determined, and the city clerk shall thereupon deliver to the manager of finance a certified copy of the ordinance.
+
+(Ord. No. 757-05, § 1, 10-17-05; Ord. No. 775-07, § 65, 12-26-07)
