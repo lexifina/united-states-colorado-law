@@ -1,0 +1,5 @@
+# Sec. 18-103. Insurance program.
+
+Deputy sheriff majors, deputy sheriff division chiefs, and the undersheriff shall receive insurance coverage under those programs in chapter 18, article VI of the Denver Revised Municipal Code, except that the city shall provide each employee a group life insurance benefit of two (2) times the employee’s annual salary, up to a maximum of four hundred thousand dollars ($400,000.00) and a double-indemnity benefit for accidental death and dismemberment, subject to the provisions and limitations contained in the contract between the city and the insurance carrier and to such requirements and conditions as the health committee may from time to time establish. Employees may voluntarily participate, at the employee’s cost, with no contribution by the city, in the deferred compensation program, the FLEX cash program, vision plan, supplemental life insurance plan, voluntary short term disability plan, and voluntary accidental death and dismemberment insurance, as long as these programs or plans are offered to the other deputy sheriffs.
+
+(Ord. No. 959-05, § 1, 12-19-05; Ord. No. 55-06, § 2, 1-23-06; Ord. No. 381-08, § 3, 7-21-08)
