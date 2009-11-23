@@ -1,0 +1,22 @@
+# Sec. 54-580. Impoundment.
+
+(a) Members of the police department are hereby authorized to remove a bicycle or an electrical assisted bicycle from any street, alley, highway, sidewalk, bridge, viaduct, tunnel, path or other public place or way, to the bicycle pound or to any lot or place maintained by the city or the department for the storage of impounded bicycles or electrical assisted bicycles, or to any other place of safety under any of the circumstances hereinafter enumerated.
+
+(1) When such bicycle or electrical assisted bicycle is not in safe mechanical condition;
+
+(2) When such bicycle or electrical assisted bicycle is not equipped as required by section 54-578;
+
+(3) When such bicycle or electrical assisted bicycle is operated by any person under the age of sixteen (16) years in violation of any ordinance of the city relating to traffic or in violation of any of the provisions of this article.
+
+(b) No bicycle or electrical assisted bicycle removed or impounded because not in safe mechanical condition or because not equipped as required by section 54-578 shall be released until such unsafe mechanical condition has been corrected or such lacking equipment has been placed on such bicycle or the manager of safety has been satisfied that such bicycle or electrical assisted bicycle will not be ridden, propelled or operated upon any street, alley, highway, sidewalk, bridge, viaduct, tunnel, path or other public place or way until such unsafe mechanical condition has been corrected or such lacking equipment has been placed on such bicycle or electrical assisted bicycle, and such bicycle or electrical assisted bicycle shall be released to the owner or person entitled to the possession thereof when the same is in safe mechanical condition and
+when such lacking equipment has been placed thereon or when the manager of safety has been so satisfied.
+
+(c) No bicycle or electrical assisted bicycle removed or impounded because operated by any person under the age of sixteen (16) years in alleged violation of any ordinance of the city relating to traffic or in alleged violation of any of the provisions of this article shall be released until the manager of safety shall have had a reasonable period of time in which to investigate or cause to be investigated the facts relative to such alleged violation; if at the conclusion of such investigation the manager finds such alleged violation to have occurred, the manager may order such bicycle or electrical assisted bicycle to be retained or further impounded for such further period not exceeding thirty (30) days as in the manager’s discretion shall seem proper, and at the expiration of such period or upon the conclusion of such investigation if the manager shall determine that such alleged violation did not occur, such bicycle shall be released to the owner or person entitled to the possession thereof.
+
+(d) Whenever a bicycle or electrical assisted bicycle is removed from any public place or way or impounded as authorized by this article and the identity of the owner or person entitled to the possession thereof is known, such owner or person shall be given notice in writing of the fact of such removal or impounding, the reasons therefor, and the place to which the bicycle or electrical assisted bicycle has been removed or in which it is impounded.
+
+(e) Whenever a bicycle or electrical assisted bicycle shall have been impounded for a period of two (2) months and no claim of ownership or the right to the possession thereof shall have been made and established to the satisfaction of the manager of safety, the manager shall consider such bicycles or electrical assisted bicycle as abandoned and the property of the city, to be disposed of as such, after the first advertising in one or more official publications of the city a notice stating that all bicycles impounded and unclaimed for a period of two (2) months will be considered as abandoned and become city property if not properly claimed within ten (10) days of the date of publication of the notice.
+
+(f) The manager of safety shall be, and is hereby empowered and authorized to adopt rules and regulations governing the procedure to be followed in the removal and impounding of bicycles or electrical assisted bicycle pursuant to the provisions of this article.
+
+(Code 1950, §§ 522.21, 522.23; Ord. No. 279-03, § 10, 4-21-03; Ord. No. 685-09, § 22, 11-23-09)
