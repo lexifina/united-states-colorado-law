@@ -1,0 +1,5 @@
+# Sec. 18-430.4. Beneficiary designations.
+
+(a) The participant shall designate one (1) individual as a beneficiary to receive benefits upon the death of the participant. The participant may designate multiple beneficiaries or a trust as beneficiary only to receive a lump-sum distribution of the entire DROP II account. If the participant designates multiple beneficiaries to receive a lump-sum distribution, the member’s DROP II account shall cease being credited interest in accordance with subsection 18-430.2(c) upon the member’s death.
+
+(b) If the participant dies with a DROP II account balance then, except as limited in (a) of this section, the designated beneficiary may receive the participant’s DROP II distribution in accordance with any of the options under this division. If, however, the participant dies during DROP II and has not designated a beneficiary or the beneficiary predeceases the participant, the DROP II benefit shall be paid in one (1) lump sum to the participant’s estate. (Ord. No. 960-05, § 1, 12-19-05; Ord. No. 350-11, § 15, 6-20-11)
