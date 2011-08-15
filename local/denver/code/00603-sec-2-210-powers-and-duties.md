@@ -1,0 +1,18 @@
+# Sec. 2-210. Powers and duties.
+
+(a) The Denver county cultural council shall institute and promulgate procedures for the application, consideration, and determination of distribution for the tier III revenues. The procedures shall expressly prohibit any and all discrimination on the basis of race, color, religion, national origin, gender, age, military status, sexual orientation, marital status, or physical or mental disability.
+
+(b) The Denver county cultural council may create criteria for the selection of facilities to receive tier III revenues, which may include an allowance for the payment or reimbursement of basic operations and special project costs, provisions for a diversity of participation, and provision for participation by new and emerging facilities as well as by stable and established facilities.
+
+(c) The Denver county cultural council shall distribute tier III revenues only to recipients meeting the requirements of Article 13 of Title 32 of the Colorado Revised Statutes as may be amended from time to time. At the time of passage of this ordinance [Ord. No. 356-11], the tier III revenues may only be distributed to either non-profit organizations that have a determination letter in effect from the U.S. internal revenue service confirming the organization meets the requirements of 26 USC 501(c)(3) and whose primary purpose is to provide for the enlightenment and entertainment of the public through the production, presentation, exhibition, advancement or preservation of art, music, theater, dance, zoology, botany, or natural history or to an agency of local government that has such primary purpose. Additionally, at the time of passage of this ordinance [Ord. No. 356-11], the tier III revenues are required to be distributed by the Denver county cultural council to facilities that have their principal office in the Denver metropolitan scientific and cultural facilities district, and which conduct a majority of their activities within the City and County of Denver, and which principally benefit the residents of the Denver metropolitan scientific and cultural facilities district.
+
+(d) The Denver county cultural council shall conduct all meetings subject to and in compliance with the requirements of Denver open meetings law set forth in article III of chapter 2 of the Revised Municipal Code.
+
+(e) The Denver county cultural council shall submit an annual plan to the board of directors of the Denver metropolitan scientific and cultural facilities district for the distribution of tier III revenues collected within the geographic boundaries of the City and County of Denver as described in Colorado Revised Statutes at Article 13 of Title 32, at the times and in the manner and form required by that board of directors.
+
+(f) The Denver county cultural council shall institute and promulgate procedures for periodic review and reporting on the activities of recipient facilities.
+
+(g) The Denver county cultural council shall report annually to the Denver city council by August 30 of its plan or plans to be submitted to the board of directors of the Denver metropolitan scientific and cultural facilities district. The Denver county cultural council additionally shall report annually to the Denver city council by December 30 any new policies and procedures utilized in composing its annual plan and policies and procedures that the Denver county cultural council intends to use in constituting its next annual plan.
+(h) The division of arts and venues Denver shall provide administrative support to the Denver county cultural council.
+
+(Ord. No. 356-11, § 1, 6-27-11; Ord. No. 434-11, § 1, 8-15-11)
