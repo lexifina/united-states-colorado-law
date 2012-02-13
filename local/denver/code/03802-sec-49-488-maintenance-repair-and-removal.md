@@ -1,0 +1,5 @@
+# Sec. 49-488. Maintenance, repair and removal.
+
+The permittee shall maintain all benches, kiosks and shelters in a safe, clean and neat condition at all times. Damaged or defaced benches, kiosks or shelters shall be repaired or replaced immediately upon notification or discovery of such condition by the permittee or the city. At a minimum, benches, kiosks and areas surrounding the benches and kiosks shall be inspected, cleaned and any necessary repairs shall be made at least once a month, or whenever notified by the manager that a bench or kiosk needs cleaning or repair, whichever is sooner. At a minimum, shelters and areas surrounding the shelters shall be inspected, cleaned, and any necessary repairs shall be made at least once a week, or whenever notified by the manager that a shelter needs cleaning or repair, whichever is sooner. Snow shall be removed from benches and shelters and the area necessary to access them within twenty-four (24) hours of the end of a snow storm.
+
+(Ord. No. 223-95, § 1, 3-27-95; Ord. No. 466-01, § 5, 6-4-01; Ord. No. 98-12, § 1, 2-13-12)
