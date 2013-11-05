@@ -1,0 +1,29 @@
+# § 2.11.2 Manager of Aviation.
+
+The Manager of Aviation, hereinafter called the "Manager," shall be the officer in full charge and control of the Department and shall devote full and entire time to the duties of the Office of Manager. The Manager shall be nominated and, by and with the consent of City Council, appointed
+$\S$ 2.11.2
+
+by the Mayor and shall hold that office at the pleasure of the Mayor and shall be a member of the Mayor’s cabinet.
+
+(Charter 1960, A16.2; added November 3, 1992; Ord. No. 536-20, § 1, 7-13-20, elec. 11-3-20)
+
+$\S$ 2.11.3 Powers and duties of Department of Aviation.
+
+The following duties and powers are hereby vested in the Department of Aviation:
+
+(A) Supervision and management of Denver municipal airport system. Management, operation, and control of the following facilities, whether located within or outside the boundaries of the City: 1) the presently existing Stapleton International Airport; 2) Denver International Airport; 3) all other airports, heliports, or functionally similar facilities; and 4) all other facilities relating to or otherwise used in connection with the foregoing or their replacements, including without limitation, buildings, structures, terminals, parking and ground transportation facilities, roadways, land, hangars, warehouses, runways, shops, hotels, motels, and administrative offices. Management, operation and control shall include the authority to dispose of any real property owned by the City and County which is determined by the Manager no longer to be necessary for the operation of the airport system, on such terms and conditions as the Manager may decide consistent with the best interests of the airport system.
+
+(B) Airport improvements. Management and control of the designing, planning, construction, reconstruction, and remodeling of all airport facilities. The designing, planning, construction, reconstruction, and remodeling may be performed by either the Department, or with the permission of the Manager and to the extent and in the manner provided by ordinance, by any person, firm, or corporation entirely at the expense of the person, firm, or corporation, all subject however to the following limitations: no airport improve-
+
+ments shall be designed, planned, constructed, reconstructed or remodeled without the prior approval of the Department.
+
+(i) All construction, reconstruction, or remodeling of airport facilities not performed by the Department, or with the permission of the Manager, by a person, firm, or corporation entirely at the expense of the person, firm, or corporation, shall be performed under contracts let by the Department. All such contracts shall be: (1) let to the lowest, responsible, responsive, qualified bidder, or, if not let in that manner; (2) let through a competitive selection process. All solicitation for such contracts shall be advertised in an official publication or in some other manner as provided by Charter or ordinance, provided however, that if public advertisement is impracticable, proposals shall be requested from at least three (3) qualified bidders or proposers. The right to reject any or all bids is reserved. No such contract for more than Fifty Thousand Dollars shall be made without a bond for its faithful performance, with sufficient surety. No other surety than a surety company approved by the Manager and Mayor shall be accepted. Any other mode of letting such contracts shall be illegal and void.
+
+(ii) The aggregate payments under any such contract shall not exceed the amounts appropriated. Upon notice, for substantial cause, or for the convenience of the City and County, the work under such contract may be suspended or terminated forthwith by the Mayor or the Manager. Every such contract shall be subject to the provisions of this Charter and the provisions of any ordinance authorizing the improvements or contracts.
+(iii) In the letting of such contracts, the Department may impose such conditions upon bidders and proposers with regards to bonds and securities and such guarantees of good faith and responsibility on the part of the bidders and proposers for the faithful completion of the work or keeping the same in repair and providing for any other material matter or thing in connection therewith as may be considered "in the best interests of the City and County," as the same may be defined by ordinance. In the absence of an ordinance, "in the best interests of the City and County" shall be determined by the Manager. The terms "qualified," "responsible," "responsive," and "competitive selection process," as used in this Section, may also be defined by ordinance, or in the absence of an ordinance, determined by the Manager.
+
+(iv) Upon default in the performance of any such contract, the Department may advertise and let a contract for the uncompleted work in like manner, without further ordinance, and charge the costs thereof to the original contractor upon his or her contract; and when a deficiency shall in such case occur, the Manager, with the approval of the Mayor, may advance the amount thereof out of any available fund dedicated exclusively to the municipal airport system, and recover the same by suit on the original contract and bond.
+
+(C) Employment of professional and technical personnel. In the manner pursuant to terms and conditions fixed by the Mayor and the Cabinet, to employ qualified professional or technical personnel for the performance of the duties imposed on or the powers invested in the Department. The Manager of Aviation may, at the Manager's sole discretion, appoint up to five persons to serve at the pleasure of the Manager in executive or other managerial positions within the Department.
+
+(Charter 1960, A16.3; added November 3, 1992; amended May 8, 2003; Ord. No. 428-02, § 1, 6-3-02, elec. 8-13-02; Ord. No. 407-13, § 2, 8-26-13, elec. 11-5-13)
