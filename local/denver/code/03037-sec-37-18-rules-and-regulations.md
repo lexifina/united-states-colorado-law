@@ -1,0 +1,3 @@
+# Sec. 37-18. Rules and regulations.
+
+The board of public health and environment shall promulgate from time to time, rules and regulations pertaining to the requirements of sanitation, cleanliness and public health as they relate to the keeping and maintaining of domesticated pet animals, animal or fowl enclosures, buildings, premises and other areas so as to avoid the creation of a health nuisance. It shall be unlawful for any person to violate a rule or regulation adopted by the board pursuant to this section. (Ord. No. 41-97, § 3, 1-13-97; Ord. No. 516-15, § 17, 8-17-15; Ord. No. 427-18, § 23, 6-11-18) Cross reference—Rules and regulations generally, § 2-91 et seq.
