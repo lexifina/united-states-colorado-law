@@ -1,0 +1,3 @@
+# Sec. 28-260. Confidentiality; records.
+
+Except in accordance with a judicial order or as otherwise provided by law, the director, and those working under the director's supervision, shall not divulge the name, address, or other identifying information of the person reporting the violation or the involved minor. Notwithstanding anything to the contrary, any authorized agent of the city, including the city auditor or the auditor's representative, has the right to access and the right to examine any pertinent records collected under this program. Complaints, completed forms, responses, and other documentation furnished to or prepared by the agency shall be preserved until final disposition of the charge. (Ord. No. 1508-18, § 1, 1-7-19)
