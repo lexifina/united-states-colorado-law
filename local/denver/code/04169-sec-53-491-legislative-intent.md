@@ -1,0 +1,5 @@
+# Sec. 53-491. Legislative intent.
+
+The city council determines and declares that low-income owner-occupants of residences in the city who are older adults, individuals with disabilities, or homeowners with dependent children are unduly burdened by the impact of low incomes and property taxes. The council also determines and declares that low-income tenant or renter-occupants of residences in the city who are older adults or individuals with disabilities are also impacted by property taxes because portions of their rent goes to pay real property taxes on their residence in the city. The council further finds that this economic burden is compounded by rising costs of living and increasing tax burdens. Therefore, the council believes that the adoption of this article is in the public interest and the real property tax assistance provisions contained herein are reasonable, proper, and necessary to allow eligible low-income owners or tenants to remain in peaceful possession of their residences.
+
+(Ord. No. 1507-18, § 10, 1-7-19)
