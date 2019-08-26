@@ -1,0 +1,5 @@
+# Sec. 2-191. Denver arts and venues.
+
+Denver arts and venues shall be responsible for the occupancy and operation, care, repair and maintenance, either by the agency, or under contract and the direction of the agency, of all facilities, structures, or parts of structures owned or leased by the city and county and used for theatre, concert, auditorium, convention, arena, or other cultural purposes, for management of the city and county cultural and arts events, and for administration of the public art program, creative sector development programs, and all related duties as described in this division unless otherwise assigned by the mayor. Denver arts and venues shall also have the management and control of all land on which such facilities or structures are located, and shall have the right to establish and make reasonable charges for the use of such facilities and structures unless otherwise assigned by the mayor. Denver arts and venues may perform other duties assigned by the mayor not inconsistent with the Charter or the Code.
+
+(Ord. No. 355-11, § 3, 6-27-11; Ord. No. 213-15, § 1, 5-18-15; Ord. No. 773-19, § 1, 8-26-19)
