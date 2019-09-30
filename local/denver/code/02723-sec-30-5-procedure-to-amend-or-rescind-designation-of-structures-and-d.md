@@ -1,0 +1,5 @@
+# Sec. 30-5. Procedure to amend or rescind designation of structures and districts for preservation.
+
+The designation of a structure or district for preservation may be amended or rescinded in the same manner as the original designation was made under the provisions of section 30-4 of this chapter; provided however, in the event a structure for preservation has been demolished or moved from the designated site, then the rescission of designation may be made by ordinance without following the procedures set forth in said section 30-4; provided further that an amendment to a designating ordinance shall not require a city council public hearing if said amendment does not change the area encompassed by the district or structure for preservation. Any application to amend the area of a district or structure for preservation or to rescind a designation shall be forwarded to city council with the commission’s recommendation.
+
+(Code 1950, § 131.12(7); Ord. No. 934-94, § 1(a), 11-14-94; Ord. No. 419-01, § 4, 5-21-01; Ord. No. 159-03, § 3, 3-3-03; Ord. No. 69-10, § 5, 2-1-10; Ord. No. 914-19, § 5, 9-30-19)
