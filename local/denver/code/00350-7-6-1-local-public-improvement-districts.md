@@ -1,0 +1,9 @@
+# § 7.6.1 Local public improvement districts.
+
+The City and County shall have the power to contract for and make local public improvements, to assess the cost thereof wholly or in part upon the property especially benefited. Any procedures necessary to implement this power, to the extent not governed by this Charter, shall be established by ordinance. In all cases when the cost of a local public improvement is to be assessed wholly or in part upon the property benefited, the improvement shall be initiated and proposed by filing a petition therefor with the Department of Transportation and Infrastructure; or the Manager of Transportation and Infrastructure, without receiving a petition therefor, may initiate and propose such local public improvements. In all cases when the cost of a local public improvement is to be assessed
+
+*Editor’s note—Ord. No. 608-05, § 1, adopted Aug. 9, 2005 and approved at an election held on Nov. 1, 2005 repealed part 6, sections 7.6.1—7.6.19, and part 7, sections 7.7.1—7.7.19, in their entirety and replaced them with a new part 6, sections 7.6.1, 7.6.2. Former parts 6 and 7 pertained to similar material and derived from the Charter of 1960, A2.4—A2.18, A2.20, A2.23, A2.29, A2.30—A2.37, A2.44, A2.45; amended November 7, 1978; amended June 16, 1987; amended November 8, 1988; amended November 3, 1992; amended March 13, 1995; amended August 26, 1996; amended November 3, 1998; amended May 8, 2001; Ord. No. 426-02, § 1, adopted June 3, 2002, elec. Aug. 13, 2002; Ord. No. 428-02, § 1, adopted June 3, 2002, elec. Aug. 13, 2002)*
+
+wholly or in part upon the property benefited, the cost shall be assessed in proportion to benefits received, subject to any provision for reduction or waiver of assessments as may be provided by ordinance.
+
+(Ord. No. 608-05, § 1, 8-9-05, elec. 11-1-05; Ord. No. 529-19, § 1, 6-24-19, elec. 11-5-19)
