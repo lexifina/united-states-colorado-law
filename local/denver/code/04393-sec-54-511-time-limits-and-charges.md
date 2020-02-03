@@ -1,0 +1,9 @@
+# Sec. 54-511. Time limits and charges.
+
+(a) The manager of transportation and infrastructure or designee, shall, on the basis of study and investigation, determine and cause to be set upon a parking meter a time limit, and a charge per increment of time, for the use, as the public convenience and safety require, of a parking metered space or multi-space section.
+
+(b) The provisions of this section pertaining to charges for use of a parking metered space or multi-space section shall not apply to any person with a mobility impairment who operates or utilizes a vehicle with properly obtained and displayed distinguishing license plates or an identifying placard obtained by a person with a mobility impairment as prescribed by law, for the time period authorized by the parking meter or for four (4) consecutive hours, whichever is greater, regardless of the time period otherwise allowed for parking in the parking metered space or multi-space section controlled by such meter. It shall be unlawful for any person who does not have a mobility impairment to exercise the privilege defined herein.
+
+(c) A vehicle may be parked in a parking metered space or multi-space section without operation of the parking meter on holidays, during those hours of the day when operation of the parking meter is not required and on such days as the manager of transportation and infrastructure or designee, on the basis of study and investigation, determines and causes to be applicable to particular groups or categories of parking meters, as the public convenience and safety require.
+
+(Code 1950, §§ 527.2, 527.3-2; Ord. No. 238-81, § 3, 5-11-81; Ord. No. 224-95, § 2, 3-27-95; Ord. No. 535-98, § 2, 8-3-98; Ord. No. 771-00, § 8, 10-2-00; Ord. No. 1052-02, § 2, 12-16-02; Ord. No. 702-10, § 1, 12-20-10; Ord. No. 39-20, § 212, 2-3-20)
