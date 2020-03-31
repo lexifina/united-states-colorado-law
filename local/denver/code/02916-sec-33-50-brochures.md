@@ -1,0 +1,5 @@
+# Sec. 33-50. Brochures.
+
+Each short-term rental shall provide a brochure on the licensed premises that includes the licensee’s contact information, a local responsible party’s contact information, and any necessary emergency contact information. For the purposes of this section, "local responsible party" means an individual located in the City and County of Denver during the entire length of the short-term rental period who has access to the licensed premises and is authorized to make decisions regarding the licensed premises. The brochure shall also provide information pertinent to the neighborhood where the short-term rental is located including, but not limited to, parking restrictions, restrictions on noise and amplified sound, trash collection schedule, relevant water restrictions, fire evacuation routes, and any other information, as required by the director, applicable to the short-term rental and the surrounding neighborhood.
+
+(Ord. No. 262-16, § 1, 6-13-16; Ord. No. 240-20, § 1, 3-31-20)
