@@ -1,0 +1,4 @@
+# Sec. 28-79. Annual report; explanation of failure to achieve annual goal.
+
+If the annual goal in section 28-57 is not met in any year, then by March 1 of the following year, the director shall submit to the mayor and city council a report comparing MWBE utilization achieved in the year to the aspirational annual goal, stating the reasons why the goal was not met, and advising and making recommendations as to continuing or further efforts that the city will take in eliminating identified discrimination in city construction, reconstruction and remodeling, and professional services, including design, and construction services contracting, and recommending actions to assist in meeting such goal in the future. This annual report shall be considered one (1) of the two (2) required reports under section 28-78.
+(Ord. No. 286-20, § 2, 4-13-20)
