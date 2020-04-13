@@ -1,0 +1,5 @@
+# Sec. 28-131. Participation goals—Time periods for documentation submitted to the city—Contracts or purchase orders for services.
+
+The documentation of good faith efforts and all DSBO required forms applicable to a project including letters of intent of a bidder or proposer and, as applicable, its subcontractors, subconsultants, subvendors, joint venturers, suppliers, manufacturers, manufacturer’s representatives, brokers, packagers, or distributors, of letters of intent to perform, shall be submitted to the DSBO director at the time of submission of the bid or proposal. During the term of a contract for services, the prime contractor is responsible for updating, or providing new, DSBO required forms as applicable any time a new MWBE or SBE subcontractor is added to a contract or project. The prime contractor must also provide copies of the MWBE or SBE certification letters to the DSBO for new MWBEs or SBE subcontractors added to the contract or project.
+
+(Ord. No. 286-20, § 3, 4-13-20)
