@@ -1,0 +1,13 @@
+# Sec. 28-133. Participation goals—Amendments and modifications to contracts for services and purchase orders.
+
+(a) Vendors, contractors, and consultants on contracts and purchase orders for services shall have a continuing obligation to immediately inform the DSBO in writing of any agreed upon increase or decrease in services, as approved by the purchasing division or user department, to be provided under such contract or purchase order, upon any of the bases discussed in this section 28-133, regardless of whether such increase or decrease in services has been reduced to writing at the time of notification.
+
+(b) Any increase in the services to be provided under a contract or purchase order for services, whether by amendment or otherwise, which increases the dollar value of the contract or purchase order, whether or not such change, is within the scope of services designated to be provided by an MWBE at the time of contract award, shall be immediately submitted to the DSBO. The contractor is responsible for obtaining purchasing division or user department approval of any such change. Those amendments or other contract modifications that involve a change in services that cannot be performed by existing subcontractors, subconsultants, subvendors, joint venturers, suppliers, manufacturer, manufacturer’s representative, brokers, distributors, or packagers or by the vendor, contractor, or consultant, shall be subject to a goal for MWBEs equal to the original goal on the contract which were included in the bid or proposal requirements. The original participation goal percentage shall be applied to the new, increased dollar amount of the contract. The vendor, contractor or consultant shall satisfy such goal as respects such changed services by soliciting new MWBEs in accordance with section 28-127 as applicable, or the vendor, contractor or consultant must
+good faith efforts set out in sections 28-128, 28-136, or 28-137. The vendor, contractor, or consultant shall supply to the DSBO director and the purchasing division or user department the documentation described in sections 28-128, 28-136 or 28-137 with respect to the increased dollar value of the contract or purchase order. (Ord. No. 286-20, § 3, 4-13-20)
+
+**Sec. 28-134. Participation goals—Payments to subcontractors, sub-consultants, joint venturers, suppliers, manufacturers, manufacturer’s representatives and brokers—Contracts for services.**
+
+All vendors, contractors and consultants shall promptly render payment to all subcontractors,
+
+subconsultants, joint venturers, suppliers, manufacturers, manufacturer's representatives, brokers, distributors, and packagers on a contract or purchase order.
+(Ord. No. 286-20, § 3, 4-13-20)
