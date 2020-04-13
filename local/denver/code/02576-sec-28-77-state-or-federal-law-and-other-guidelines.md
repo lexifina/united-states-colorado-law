@@ -1,0 +1,5 @@
+# Sec. 28-77. State or federal law and other guidelines.
+
+In making any findings required herein, the director may incorporate by reference rules, procedures and powers of C.R.S. § 24-4-101 et seq. as they may exist on the date of enactment of this article and its divisions or as they may be amended. In making any findings required herein or in aid of definition or interpretation of any term or phrase herein, or by way of procedure or process, the director may utilize as a guide, insofar as they are consistent with the purposes of this article III and its divisions, provisions of federal law, including without limitation the provisions of 49 Code of Federal Regulations and 13 Code of Federal Regulations, or successor regulations, as they exist on the date of enactment of this article III and its divisions or as they may be amended, provided that no substantive provision of such federal law that is inconsistent with or contradictory to the provisions of this article III and its divisions shall be used.
+
+(Ord. No. 286-20, § 2, 4-13-20)
