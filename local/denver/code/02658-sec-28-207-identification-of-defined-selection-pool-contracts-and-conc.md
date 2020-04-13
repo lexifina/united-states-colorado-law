@@ -1,0 +1,31 @@
+# Sec. 28-207. Identification of defined selection pool contracts and concession agreements; determination of defined selection pool requirements.
+
+The director, in collaboration with the department heads, may on the basis of contract or concession agreement categories, types, size
+standards or other consistent criteria for selection, identify and determine those contracts and concession agreements proposed to be restricted by the director for award to SBEs, SBECs, or EBEs under this article VII. The stated selection criteria may differ among agencies of the city. Certification as an SBE, SBEC, or EBE shall thereupon be established as a condition of responsiveness to a bid or proposal on such selected contracts and concession agreements. Such selected contracts and concession agreements, referred to as defined selection pool contracts and concession agreements, shall be awarded only to responsive low-bidder SBE, SBEC, or EBE (as applicable) bidders on bid contracts and to responsive SBE, SBEC, or EBE proposers (as applicable) on non-bid contracts and concession agreements. Such bidders and proposers may also function as brokers, joint venturers, manufacturers, manufacturer’s representatives, packagers, regular dealers or suppliers, to the extent consistent with the definitions of those terms contained in section 28-204, so long as the SBE, SBEC, or EBE bidder or proposer, also performs a commercially useful function as a contractor, consultant, or concessionaire, as applicable, on the contract or concession agreement, and does not function as a conduit.
+
+(Ord. No. 286-20, § 4, 4-13-20; Ord. No. 833-21, § 17, 8-23-21)
+
+Sec. 28-208. Contracts for construction, reconstruction and remodeling—Defined selection pool contracts—Compliance with defined selection pool requirements.
+
+(a) The bid or competitive selection process specifications for each defined selection pool construction contract shall require that all bidders or proposers seeking to contract with the city or a private owner on such project shall address the project defined selection pool requirements through one (1) or both of the following subsections:
+
+(1) The value of the commercially useful function to be self-performed by the SBE or EBE bidder or proposer shall count to the extent provided in section 28-212 toward satisfaction of the SBE or EBE defined selection pool performance requirements; or
+
+(2) If the bidder or proposer submits a joint venture agreement that includes one (1) or more SBEs or EBEs, the value of the commercially useful function to be performed by the SBE or EBE in the joint venture shall count to the extent provided in section 28-212 toward satisfaction of the SBE or EBE defined selection pool requirements. The joint venture is subject to the review and approval by the director and the joint venture agreement shall be provided to the director within a time period before the date of bid opening or the date of proposal in the case of a competitive selection process defined by the director. Joint venturer participation will count toward the satisfaction of the SBE or EBE defined selection pool requirements upon confirmation by the director of the utilization in the joint venture of joint management and full integration of work forces by the joint venturers.
+
+(b) Notwithstanding any other provision of this article VII, if a department head finds, with respect to a particular contract, that the best interests of the city would be served by the negotiation of a contract, including, but not limited to, a design-build or construction manager-general contractor contract, through a competitive selection process based wholly on quality, without reference to selection by low bid of the contractor or its subcontractors or suppliers, the analysis of the SBE or EBE defined selection pool requirements by such contractor shall be determined on the basis set out in sections 28-214 through 28-218, provided that, in the event of such an analysis, all references in those sections to consultant shall also be deemed to refer to contractor.
+
+(c) Graduation of an SBE, SBEC, or EBE shall not affect the contribution made by the SBE, SBEC, or EBE toward its performance under defined selection pool requirements if the work was bid or proposed to be performed by the
+$\S 28-208$
+
+SBE, SBEC, or EBE prior to the date of ineligibility for certification based on achievement of the graduation criteria.
+
+(Ord. No. 286-20, § 4, 4-13-20; Ord. No. 833-21, § 18, 8-23-21)
+
+**Sec. 28-209. Contracts for construction, reconstruction and remodeling—Defined selection pool contracts—SBE subcontractor and supplier minimum utilization requirements.**
+
+(a) In addition to determining that a contract should be subject to the defined selection pool requirements set out in section 28-207, the director may, in collaboration with the department heads, also add a requirement to the bid or competitive selection process instructions for each defined selection pool construction contract assigning a minimum utilization requirement on such contract for SBE utilization as subcontractors or suppliers, based upon a percentage of the dollar value of all work on such contract; provided that, if the director determines it to be in the best interests of the city, the director may in consultation with the user department waive the application of minimum SBE subcontractor or supplier utilization for a given contract. The minimum utilization requirement assigned by the director to each such contract may vary from contract to contract consistent with the availability of SBEs with respect to such contract. Such minimum utilization requirement, if established, is not a goal, but a mandatory requirement of the contract. The DSBO shall establish a methodology for the establishment of minimum utilization requirements through rules and regulations. Such methodology shall consider the reasonably known availability of SBEs in specific industry groupings that are associated with individual projects.
+
+(b) The following factors shall count toward SBE utilization requirements as more specifically provided below: portions of work undertaken by SBEs as subcontractors, suppliers, manufacturers, manufacturer’s representatives or brokers.
+
+(Ord. No. 286-20, § 4, 4-13-20)
