@@ -1,0 +1,3 @@
+# § 2.6.2 Manager of Safety.
+
+The Manager of Safety shall be the officer in full charge of said department, subject to the supervision and control of the Mayor, shall devote full time to the duties of the office, and may appoint a Deputy Manager of Safety, who shall in addition to any other duties assigned perform such functions and exercise such powers of the Manager as the Manager may specifically assign to such Deputy. The Manager of Safety shall be nominated and, by and with the consent of City Council, appointed by the Mayor and hold office at the pleasure of the Mayor. (Charter 1960, A9.2; amended October 26, 1971; Ord. No. 428-02, § 1, 6-3-02, elec. 8-13-02; Ord. No. 536-20, § 1, 7-13-20, elec. 11-3-20)
