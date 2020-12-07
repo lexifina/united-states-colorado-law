@@ -1,0 +1,7 @@
+# Sec. 53-8. Returns required upon sale of business; purchaser subject to lien.
+
+(a) Any taxpayer who shall sell out a business or stock of goods or shall quit business shall be required to make out a return as provided in this chapter within ten (10) days after the date the taxpayer sold out the business or stock of goods or quit business, and a successor in business shall be required to withhold sufficient of the purchase money to cover the amount of the tax due and unpaid until such time as the former owner shall produce a receipt from the manager showing that the taxes have been paid or a certificate that no taxes are due.
+
+(b) If the purchaser of a business or stock of goods shall fail to withhold the purchase money as provided in subsection (a), and the tax shall be due and unpaid after the ten (10) day period allowed, the purchaser, as well as the taxpayer, shall be personally liable for the payment of the taxes unpaid by the former owner. Likewise, anyone who takes any stock of goods or business fixtures of or used by any employer under lease, title-retaining contract or other contract arrangement, by purchase, foreclosure sale or otherwise, takes same subject to the lien for any delinquent taxes owed by such employer and shall be liable for the payment of all delinquent taxes of such prior owner, not, however, exceeding the value of the property so taken or acquired.
+
+(Ord. No. 1305, § 1, 12-7-20)
