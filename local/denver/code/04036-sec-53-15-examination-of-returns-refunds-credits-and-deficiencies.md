@@ -1,0 +1,13 @@
+# Sec. 53-15. Examination of returns; refunds, credits and deficiencies.
+
+(a) As soon as practicable after a return is filed, as required by this chapter, the manager shall examine it for correctness. If it then appears that the correct amount of tax to be remitted is greater or less than that shown in the return, the tax shall be recomputed.
+
+(b) If the amount paid exceeds that which is due, the excess shall be refunded with interest pursuant to section 53-14 of the Code, or credited against any subsequent remittance from the same taxpayer, provided, however, that refunds or credits to vendors for taxes collected under articles II, III, IV, or VII of this chapter or to employers for taxes collected under article V of this chapter are limited to those who at the time of refund or credit have either credited their customer’s or employee’s account or refunded to their customer or employee the taxes paid in error, and in such case the vendors or employers may receive from the manager a refund or credit for the amount, limited, however, for any transaction or series of transactions premised upon the error to an aggregate amount of not more than five hundred thousand dollars ( $500,000.00) that is claimed within three (3) years after the return is filed, provided, however, that if the three-year period for assessment of tax has been extended pursuant to section 53-32 of the Code, then a claim for refund or credit may be made within such extended period; and provided, further, that if excess payments that the vendor, employer, or business did not collect from the customer or employee are discovered by the manager, those payments, if made within the aforesaid three-year period or extended three-year period, shall
+
+be refunded or credited against subsequent remittances up to an aggregate amount of five hundred thousand dollars ($ 500,000.00) only to the extent they exceed any deficiencies disclosed by an audit by the manager of the vendor’s, employer’s, or business’ books and records of accounts.
+
+(c) If the amount paid is less than the amount due, the difference, together with interest thereon at the rate of one (1) percent each month, or fraction thereof, from the time the return was due until the date paid, together with applicable penalty, if any, shall be paid over by the vendor, employer, business, or telecommunications business within thirty (30) days after written notice and demand for payment from the manager.
+
+(d) An application for refund for taxes paid in error by the purchaser or employee and not refunded or credited by the vendor or employer to the purchaser or employee shall be made only in accordance with the procedures found in section 53-14 of the Code.
+
+(Ord. No. 1305, § 1, 12-7-20)
