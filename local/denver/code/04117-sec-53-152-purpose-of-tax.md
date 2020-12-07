@@ -1,0 +1,3 @@
+# Sec. 53-152. Purpose of tax.
+
+The council declares that the purpose of the levy of the tax imposed by this article is for the raising of funds for the payment of the expenses of operating and improving the city and its facilities and for the payment of the principal of and interest due upon any special revenue bonds lawfully authorized and issued by and on behalf of the city; in accordance with this purpose, the proceeds of the tax shall be placed in the unapportioned sales, use, and lodger’s tax account of the fund plan, section 20-18 of the Code, from which shall be allocated, apportioned and transferred as therein provided such sums to the respective funds and accounts as are indicated and for the purposes that may be therein stated. (Ord. No. 1305, § 4, 12-7-20)
