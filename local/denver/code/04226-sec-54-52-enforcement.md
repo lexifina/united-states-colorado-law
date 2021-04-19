@@ -1,0 +1,10 @@
+# Sec. 54-52. Enforcement.
+
+(a) *Notice of violation.* If it is determined by the manager of DOTI or the manager of CPD, or either of them or their designee(s) that a violation of this division or the rules and regulations promulgated hereunder has occurred, the manager or his designee shall, in writing, notify the owner of the property or responsible party through the issuance of a notice of violation. The notice of violation shall require compliance within ten (10) days, unless otherwise specified in the rules and regulations. The notice of violation may be served by personal service; first class mail and posting the subject property or by posting the subject property and publishing the notice in the official city newspaper.
+
+(b) *Notice of violation; contents.* The notice of violation shall identify the property in violation, generally describe the violation, describe the proposed remedy to cure said violation, and give notice that failure to cure the violation is prohibited by city law and may lead to legal action. The notice of violation shall state that the owner or responsible party may appeal the notice of violation by following the appeal process found in section 56-106 of this Code within the same time period allowed to cure in the notice of violation, and by paying an appeal fee of one hundred dollars ($100.00).
+
+(c) *Appeals.* An owner who has been affected by a determination made pursuant to the provisions of this division 3 may appeal that determination to the manager by following the procedures set forth in section 56-106 of this Code. An appeal made pursuant to this section must be filed within the time prescribed for cure in the notice of violation, and an appeal fee of one hundred dollars ($100.00) must be paid at the time the appeal is filed.
+
+(d) In addition to any other method of enforcement of this article, the executive director of DOTI, or the executive director of CPD, or either of their respective designees may, by rules and regulations, administer citations pursuant to article XII (Administrative citations), chapter 2, Denver Revised Municipal Code, to enforce this division.
+(Ord. No. 342-21, § 1, 4-19-21)
