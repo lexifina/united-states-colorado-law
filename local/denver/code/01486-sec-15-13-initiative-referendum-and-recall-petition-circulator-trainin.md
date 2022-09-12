@@ -1,0 +1,5 @@
+# Sec. 15-13. Initiative, referendum, and recall petition circulator training.
+
+The clerk and recorder shall promulgate rules and regulations for developing and conducting circulator training programs for paid and volunteer circulators. The clerk and recorder must conduct the training programs in the broadest, most cost-effective manner available to the clerk and recorder, including but not limited to, training sessions for persons associated with the proponents or a petition entity, and by electronic and remote access. The proponents of an initiative, referendum, or recall petition or the representatives of a petition entity must inform paid and volunteer circulators of the availability of these training programs as one (1) manner of complying with the requirements of this article. For purposes of this subsection, petition entity shall mean any person or issue committee that directly or indirectly provides compensation to a circulator to circulate an initiative, referendum, or recall petition.
+
+(Ord. No. 983-22, § 6, 9-12-22)
