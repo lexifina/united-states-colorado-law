@@ -1,0 +1,5 @@
+# Sec. 2-417. Duty to keep books and records.
+
+It shall be the duty of every store subject to the provisions of this article to keep and preserve suitable records and such other books or accounts as may be necessary to determine the amount of the disposable bag fee for the collection, withholding, or payment of which the store is liable under this article. It shall be the duty of every store to keep and preserve (for a period of four (4) years following the later of: the due date of the return; or the date the return is actually filed, all such books, invoices and other records necessary to determine the disposable bag fee, and the same shall be open for examination by the executive director. Upon demand by the executive director, the store shall make the books, invoices, accounts or other records it maintains available at the office of the executive director or some other place designated by the executive director for examination, inspection and audit by the executive director and the store shall maintain its books, invoices, accounts or other records until the examination, inspection and audit is completed.
+
+(Ord. No. 1545-22, § 1, 12-19-22)
