@@ -1,0 +1,3 @@
+# Sec. 28-320. Purpose and scope.
+
+The Denver Construction Careers Program (DCCP) of the Denver Economic Development and Opportunity (DEDO) or its successor agency shall be responsible for the performance of the functions, powers, and duties assigned it by this article XI as well as those assigned by the executive director of DEDO. The DCCP’s purpose shall include the development of policies, rules, and regulations to increase the availability of a skilled construction workforce by increasing the availability of apprenticeships and other approved training programs and requiring the utilization of workers living in economically disadvantaged areas and workers experiencing economic disadvantage on large city construction projects. (Ord. No. 387-23, § 2, 5-1-23)
