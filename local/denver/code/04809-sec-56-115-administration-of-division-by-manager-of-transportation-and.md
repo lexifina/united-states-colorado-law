@@ -1,0 +1,5 @@
+# Sec. 56-115. Administration of division by manager of transportation and infrastructure.
+
+The administration of the provisions of this division is hereby vested in and shall be exercised by the manager of the department of transportation and infrastructure who may (1) set priorities for the allocation of wastewater resources to protect or restore the city’s watersheds, its tributaries and waterways as described in this division, without an obligation at any point in time to direct resources to any particular endeavor, and (2) in accordance with article VI of chapter 2, prescribe forms and rules and regulations in conformity with this division for the ascertainment, computation and collection of the fees and charges imposed hereunder, and for the proper administration and enforcement hereof. The manager of transportation and infrastructure may delegate the administration of this division, or any part thereof, subject to the limitations of the Charter and this Code, to duly qualified deputies and agents of the manager of transportation and infrastructure.
+
+(Ord. No. 160-80, § 1(167A.8), 4-14-80; Ord. No. 39-20, § 254, 2-3-20; Ord. No. 564-23, § 5, 6-5-23)
