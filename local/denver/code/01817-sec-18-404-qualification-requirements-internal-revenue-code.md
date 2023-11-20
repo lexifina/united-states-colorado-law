@@ -1,0 +1,18 @@
+# Sec. 18-404. Qualification requirements—Internal Revenue Code.
+
+Internal Revenue Code preemption. Notwithstanding other provisions of this article and the plan, the following qualification requirements and limitations shall take precedence over and govern conflicting provisions that do not meet the minimum requirements applicable to governmental plans for qualification under section 401(a) of the Internal Revenue Code:
+
+(1) No part of the corpus of the trust or income derived therefrom may be used for or diverted to any purpose other than that of providing benefits to members and their beneficiaries and defraying reasonable expenses of administering the trust and plan.
+
+(2) Forfeitures arising from severance of employment, death or any other reason may not be applied to increase the benefits any member or beneficiary would otherwise receive under the plan.
+(3) To the extent of available funds in the trust, in the event of the permanent discontinuance of all contributions or upon termination, or partial termination of the plan, each member will be fully vested in the benefits the member has accrued at the date of the discontinuance or termination (or partial termination), and, upon meeting eligibility requirements for a particular benefit under the terms of the plan, the member will be fully vested in the accrued benefit.
+
+(4) A member’s benefit shall begin no later than April 1 of the calendar year following the calendar year in which the member reaches the age of seventy-three (73) years or retires, whichever is later.
+
+(5) The benefits paid under this plan may not exceed the limitations specified by section 415 of the Internal Revenue Code, as automatically adjusted January 1 of each year under section 415(d) of the Internal Revenue Code. The annually adjusted dollar limit shall apply to the benefits of all current, former and retired members (with benefits limited by section 415(b)), as specified in applicable regulations. The compensation taken into account for benefits under the plan shall not exceed the applicable amount permitted under section 401(a)(17) of the Internal Revenue Code; however, for any participant who became a member before January 1, 1996, the limitation on annual compensation taken into account shall not be less than the amount which was allowed to be taken into account under the Ordinance as in effect on July 1, 1993 as determined and set forth in Ordinance No. 1030, Series 1995 (which was $200,000, adjusted for changes in the cost of living under section 415(d) of the Internal Revenue Code). The Internal Revenue Code provisions are hereby incorporated by reference as the limitations applicable to this article and plan, and shall take precedence over, and control where inconsistent with the provisions set forth in this article or plan.
+
+(6) Any member or beneficiary (“distributee”) who is entitled to an eligible rollover distribution, or is entitled to make an eligible rollover distribution, as defined in section 402(c)(4) of the Internal Revenue Code, may elect to have the portion of the distribution that would otherwise be included in the gross income of the distributee for federal income tax purposes transferred directly to an eligible retirement plan, as defined in section 402(c)(8)(B) of the Internal Revenue Code, designated by the distributee.
+
+(7) All benefits paid from the trust pursuant to the plan shall be distributed in accordance with the minimum distribution requirements of section 401(a)(9) of the Internal Revenue Code, including those Treasury Regulations pertaining to non-spousal beneficiaries.
+
+(Ord. No. 960-05, § 1, 12-19-05; Ord. No. 350-11, § 2, 6-20-11; Ord. No. 1617-23, § 2, 11-20-23)
