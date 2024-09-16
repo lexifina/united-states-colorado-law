@@ -1,0 +1,3 @@
+# Sec. 49-148. Sidewalk service charge adjustments.
+
+Not later than one (1) year after the manager commences billing and collection of the sidewalk service charge, and on an annual basis thereafter, the department shall review the sidewalk service charge and, in accordance with the rules and regulations adopted by the manager, may adjust the sidewalk service charge as necessary to fund the sidewalk program accounting for inflationary pressures on operational and construction costs based upon a blended rate of various price and cost indices, which may include the then-current United States Department of Labor’s Consumer Price Index and the then-current Colorado Department of Transportation’s Colorado Construction Cost Index. (Ord. No. 1076-24, § 1, 9-16-24)
