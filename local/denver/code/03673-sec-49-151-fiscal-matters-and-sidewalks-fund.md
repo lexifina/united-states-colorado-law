@@ -1,0 +1,14 @@
+# Sec. 49-151. Fiscal matters and sidewalks fund.
+
+(a) All fees and charges paid and collected pursuant to this division shall be segregated, credited and deposited in the sidewalk enterprise fund as provided in the fund plan (to be referred to as the "sidewalks enterprise fund"), and shall not be transferred therefrom to any other account of the city, except to pay for expenses directly attributable to the sidewalk program.
+
+(b) The fees and charges paid and collected by virtue of this division shall not be used for general or other governmental or proprietary purposes of the city, except to pay for the equitable share of the costs of accounting, management, and government thereof. Instead, the fees and charges shall be used, other than as described above, solely to pay for the costs permitted in the sidewalk enterprise fund attributable to the operation of the sidewalk program.
+
+(c) Except as required to meet City standards for construction or widening of a sidewalk, the fees and charges paid and collected by virtue of this division shall not be used for scope including, but not limited to, landscaping (except as needed to restore landscaping disturbed as part of construction or reconstruction), street furniture, structures, roadways, curb and gutter modifications (except as required incidental to construction or reconstruction of a sidewalk), or snow removal. When disputes arise regarding the use
+of funds for scope related to construction, repair, or reconstruction of sidewalks and sidewalk infrastructure, the manager shall have the authority to determine appropriate use of the sidewalks enterprise fund.
+
+(d) The city may pledge a portion or all fees and charges collected under this division, including those anticipated to be collected, to the payment of principal, interest, premiums (if any), costs of issuance, and other amounts due on any revenue bond, note, certificate, contract, or other obligations issued or entered into for financing the design, construction, construction inspection, reconstruction, improvement, replacement and installation of sidewalks and sidewalk infrastructure under this division and the acquisition of interests in land, or for the payment to settle any claim resulting from an alleged dangerous condition of the sidewalks if agreed to by the city or the city is found liable by a court of competent jurisdiction.
+
+(e) The annual budget of the department shall include a proposed budget for the sidewalks enterprise fund for the construction, reconstruction and repair of sidewalks and sidewalk infrastructure for the ensuing budget year. There shall also be included in the annual budget a statement of all amounts presently in the sidewalks enterprise fund, and an estimate of anticipated revenues for the ensuing budget year.
+
+(Ord. No. 1076-24, § 1, 9-16-24)
