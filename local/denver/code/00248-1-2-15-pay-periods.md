@@ -1,0 +1,3 @@
+# § 1.2.15 Pay periods.
+
+All salaries and compensation of all officers and employees shall be payable at periods of time as may be provided by ordinance or in accordance with collective bargaining agreements. Any Charter or ordinance changes relating to pay schedules shall not affect any rights or benefits that have vested prior to the enactment of such changes, even if that should require the maintenance of dual payroll systems by the City. (Charter 1960; C5.16, C5.17; amended February 17, 1914; amended November 3, 1998; amended November 7, 2001; Ord. No. 676-02, § 1, 8-26-02, elec. 11-5-02; Ord. No. 0716-24, § 1, 7-15-24, elec. 11-5-24)
