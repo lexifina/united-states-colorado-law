@@ -1,0 +1,3 @@
+# Sec. 48-136. Rules and regulations.
+
+The director of excise and licenses, the board of public health and environment, the manager of community planning and development, the manager of transportation and infrastructure, the manager of aviation, and/or the executive director of the office of climate action, sustainability, and resiliency may adopt such reasonable rules and regulations as may be necessary for the purpose of administering and enforcing the provisions of this article and any other ordinances or laws relating to and affecting non-residential waste requirements in the city, which may include a responsible party’s duty to demonstrate commitment and/or compliance with this article. (Ord. No. 628-25, § 3, 9-15-25)
