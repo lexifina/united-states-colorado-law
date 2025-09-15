@@ -1,0 +1,5 @@
+# Sec. 10-418. Administrative fee.
+
+The building official is authorized to impose an administrative fee in the amount of one hundred and five dollars ($105.00) per application for the issuance of a permit to a qualifying project. The building official may adjust the fee annually in an amount equal to the percentage change from the previous calendar year in the United States Department of Labor (Bureau of Labor Statistics) consumer price index for Denver-Aurora-Lakewood, all items, all urban consumers, or its successor index. Any such adjustment, if made in the sole discretion of the building official, shall take effect on July 1, 2027, and annually thereafter. The building official shall issue a publicly available fee schedule reflecting the change prior to any such adjustment taking effect. The annual inflation adjustment shall apply to and be collected in conjunction with the issuance of any demolition, residential construction, or commercial construction permit on or after July of the year in which the adjustment is made, regardless of when the application for the permit was made.
+
+(Ord. No. 628-25, § 1, 9-15-25)
