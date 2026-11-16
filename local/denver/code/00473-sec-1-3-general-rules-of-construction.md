@@ -1,0 +1,3 @@
+# Sec. 1-3. General rules of construction.
+
+The provisions of this Code shall be liberally construed to effect the purposes expressed therein or implied from the expressions thereof. In case of doubt or ambiguity in the meaning of such provisions, the general shall yield to the particular. Reference for interpretation and construction shall tend to further the accomplishment of the elimination of the particular mischiefs for which the provisions were enacted. Words shall be construed according to the context and the approved usage of the language, but technical words and phrases, and such others as may have acquired a peculiar and appropriate meaning in law, shall be construed according to such meaning.
