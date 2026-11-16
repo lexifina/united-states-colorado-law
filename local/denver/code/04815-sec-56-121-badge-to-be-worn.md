@@ -1,0 +1,5 @@
+# Sec. 56-121. Badge to be worn.
+
+Any person furnishing gas, electricity, water, steam, steam heat, telegraph, telephone or messenger service, and who has upon the premises of its customers or patrons, or upon any private or public premises, any pipes, wire, meters, telephones, instruments, devices or apparatus used for the purpose of carrying or measuring the products delivered to such customers or patrons, or for indicating, facilitating or registering the efficiency or capacity of such service, shall furnish to each and every employee or inspector whose duty it is to inspect, repair or replace any such pipes, wires, meters, telephones, instruments, devices or apparatus, a suitable metallic badge, not less than one and three-fourths (1¾) inches square; which badge shall contain the name of the person employing such inspector or employee, and also the words "meter inspector," "water inspector," etc., as the case may be, and which badge shall be worn by such employee or inspector in a conspicuous place upon the person while engaged in such inspection, repair or replacement.
+
+(Code 1950, § 432.1)
