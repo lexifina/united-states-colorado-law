@@ -1,0 +1,5 @@
+# Sec. 56-305. Unlawful to maintain overhead telecommunications lines or utility poles.
+
+It shall be unlawful for any owner to maintain overhead telecommunications facilities in any location where the manager has requested the underground relocation of electric distribution lines under the authority or the city's electric utility franchise, and such electric distribution facilities have in fact been relocated underground. It shall be unlawful for any owner to maintain overhead telecommunications facilities in any location where the manager has ordered the owner to relocate underground or remove the overhead facilities on the basis that overhead facilities interfere with the improvement of any public right-of-way or any other city-owned property. Any owner who maintains overhead telecommunications facilities in defiance of the manager's written demand to remove such lines and poles in accordance with section 56-302 shall be subject to a fine of up to nine hundred ninety-nine dollars ($999.00) per day for each day in which the overhead telecommunications facilities remain in place. In addition to the
+
+4006 [The next page is 4015]
