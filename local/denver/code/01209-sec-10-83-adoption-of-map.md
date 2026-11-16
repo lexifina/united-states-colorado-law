@@ -1,0 +1,5 @@
+# Sec. 10-83. Adoption of map.
+
+For the purposes of this article only, the attached map, which map in no way amends or repeals any other map contained in any other ordinance of the city, shall be and hereby is approved and adopted and the portion thereon indicated within the solid black boundary line shall be and hereby is determined to be and is designated as the area necessary for the protection and preservation of the governmental complex known as the civic center. The restrictive provisions of this article shall be in full force and effect as to the portion of the attached map indicated within the solid black boundary line except that any area within the solid black boundary line which is also restricted by the restrictive provisions of Article IV of this chapter (restrictions on structures within areas necessary to preserve mountain views), shall be restricted by the restrictive provisions of such article and not by the restrictive provisions of this article.
+
+(Code 1950, § 646.4-1)
