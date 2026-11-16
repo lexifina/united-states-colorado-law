@@ -1,0 +1,5 @@
+# Sec. 54-508. Purchase of meters.
+
+The city is hereby authorized to purchase, lease or otherwise acquire and install as many parking meters as may be necessary to install in the parking metered spaces provided under this division; provided, that such meters may be removed at any time by the city and any contract entered into by and between the city and the person from whom the meters shall be, or are purchased, leased or otherwise acquired, shall provide that upon the giving of thirty (30) days’ notice in writing by the city to such person of its election to terminate the contract, the same shall thereupon be terminated and there shall be no obligation on the part of the city to further perform under the contract nor shall the city be liable for its failure to further perform. The consideration paid for the purchasing, leasing or other acquisition and installation of the parking meters shall be paid out of the proceeds obtained from the operation thereof upon such basis and percentages as may be agreed upon, the remaining proceeds to be paid into the general fund of the city.
+
+(Code 1950, § 527.9)
