@@ -1,0 +1,7 @@
+# Sec. 10-414. Recycle and reuse requirements.
+
+(a) *In general*. For permit applications submitted on or after September 1, 2026, the contractor for a qualifying project must divert at least fifty (50) percent of the total amount by weight of construction and/or demolition debris produced on the site of a qualifying project by recycling, reusing, or recycling and reusing, at minimum three (3) of the covered materials. For permit applications submitted on or after September 1, 2036, the contractor for a qualifying project must divert at least sixty-five (65) percent of the total amount of weight of construction and/or demolition debris produced on site of a qualifying project by recycling, reusing, or recycling and reusing, at a minimum three (3) of the covered materials.
+
+(b) *Prohibited materials*. The total amount of construction and demolition debris does not include material containing asbestos or lead, or material that is considered hazardous as defined either by the Environmental Protection Agency, the Colorado Department of Public Health and Environment, or Denver department of public health and environment.
+
+(c) *Demolition and construction*. When work at a location determined to be a qualifying project includes both total demolition and construction, the total demolition portion of the work is considered one (1) qualifying project, and the construction portion of the work is considered another separate qualifying project. A qualifying
