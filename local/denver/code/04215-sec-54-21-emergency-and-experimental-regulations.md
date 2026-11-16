@@ -1,0 +1,3 @@
+# Sec. 54-21. Emergency and experimental regulations.
+
+The manager of safety, in collaboration with the city traffic engineer, where a function of the city traffic engineer is involved, is hereby empowered to make regulations necessary to make effective the provisions of this chapter, and to make and enforce temporary and experimental regulations to cover emergencies and special conditions; provided, such regulations are promulgated in writing, signed by the manager of safety and maintained in the manager’s office as public records. No such experimental or temporary regulation shall remain in effect for more than ninety (90) days. (Code 1950, §§ 502.3-3, 502.3-4)
