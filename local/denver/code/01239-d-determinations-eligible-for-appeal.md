@@ -1,0 +1,3 @@
+# (d) Determinations eligible for appeal.
+
+The owner may appeal the notice of violation, requirement to post no trespassing signs, rejection of a remedial plan, the manager’s determination that the owner has failed to comply with an approved remedial plan, and the manager’s determination to order or take emergency abatement action. Placement on the neglected and derelict building list, assessment of the neglected and derelict building fees, and the requirements to designate an agent and file a registration statement under section 10-143, however, are ministerial acts or requirements that may be considered as part of an determination eligible for appeal, but are not a separate basis for filing an appeal.
