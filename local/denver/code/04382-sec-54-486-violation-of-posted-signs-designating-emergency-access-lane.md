@@ -1,0 +1,5 @@
+# Sec. 54-486. Violation of posted signs designating emergency access lanes on public roadway or private property.
+
+At any place within the city where authorized signs designating an emergency access lane are posted along a public roadway or on private property, pursuant to the provisions of this chapter, giving notice of parking limitations, regulations, restrictions or prohibitions, it shall be unlawful for any person to park or stop a vehicle in any manner in violation of, or contrary to the provisions contained on such signs except in compliance with the directions of a member of the police department or fire department, or traffic-control signal, sign or device, or except momentarily for the purpose of loading or unloading passengers when such parking does not obstruct, impede or endanger any traffic. The police department is hereby authorized to issue a citation and may immediately remove, or cause to be removed, a vehicle parked or stopped in violation hereof, in accordance with the provisions of section 54-811.
+
+(Code 1950, § 520.1-2)
