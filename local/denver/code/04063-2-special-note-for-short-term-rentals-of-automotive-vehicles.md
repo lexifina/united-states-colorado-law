@@ -1,0 +1,3 @@
+# (2) Special note for short-term rentals of automotive vehicles.
+
+Automotive vehicles as defined in this article, when they are for any term of thirty (30) days or less, hired for use, rented, leased or transferred under a grant of a license to use, shall be taxed at the rate of seven and one-quarter (7.25) percent of the rentals paid or purchase price. In order to avoid amounts that are fractions of pennies, taxpayers shall use a rounding procedure approved by the manager when computing the tax. One and three-quarters (1.75) percent of such tax shall be used to pay debt related to and costs of operating, maintaining and improving the National Western Center Campus and the Colorado Convention Center and other tourism related projects.
