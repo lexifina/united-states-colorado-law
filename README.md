@@ -56,7 +56,7 @@ The Constitution of the State of Colorado and the Colorado Revised Statutes as a
 | `title-43/` | Colorado Revised Statutes, Title 43: Transportation (402 sections) | 1 | As printed in the Colorado Revised Statutes 2022, dated 10 August 2022 (oldest version available) |
 | `title-44/` | Colorado Revised Statutes, Title 44: Revenue - Regulation of Activities (463 sections) | 2 | 2022 edition baseline and SB 23-019, chapter 2 of the 2023 advance legislative service, effective 3 March 2023 |
 
-The Constitution and CRS title records contain 30,415 units, including the Title 44 amendment by SB 23-019. A further 441 separate as-enacted 2023 session laws contain 1,920 units. In total, this record contains 488 acts and 32,335 units. The official 2023 regular-session listing names 474 chapters: 441 are included and 33 remain held for date, text or image review. Other sessions and regulations are not included.
+The Constitution and CRS title records contain 30,415 units, including the Title 44 amendment by SB 23-019. A further 441 separate as-enacted 2023 session laws contain 1,920 units. In total, this record contains 488 acts and 32,335 units. The official 2023 regular-session listing names 474 chapters: 441 are included and 33 remain held for date, text or image review. Since 2026-11-30 the record also holds session laws of other sessions (`session-laws/`), the Code of Colorado Regulations (`administrative-code/`) and the Colorado Register (`register/`).
 
 ## Where the text comes from
 
